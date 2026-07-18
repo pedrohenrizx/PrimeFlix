@@ -1,0 +1,10 @@
+[Sat Jul 18 00:00:39 2026] PHP 8.3.6 Development Server (http://localhost:3000) started
+[Sat Jul 18 00:01:07 2026] [::1]:47518 Accepted
+[Sat Jul 18 00:01:07 2026] [::1]:47518 [200]: GET /
+[Sat Jul 18 00:01:07 2026] [::1]:47518 Closing
+[Sat Jul 18 00:01:07 2026] [::1]:47534 Accepted
+[Sat Jul 18 00:01:07 2026] [::1]:47534 [200]: GET /assets/js/script.js
+[Sat Jul 18 00:01:07 2026] [::1]:47534 Closing
+[Sat Jul 18 00:01:08 2026] [::1]:47540 Accepted
+[Sat Jul 18 00:01:08 2026] [::1]:47540 [200]: GET /api.php
+[Sat Jul 18 00:01:08 2026] [::1]:47540 Closing
